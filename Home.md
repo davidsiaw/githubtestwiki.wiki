@@ -7,7 +7,7 @@ This wiki is meant to test features of GitHub wiki
 - [x] this is a complete item
 - [ ] this is an incomplete item
 
-🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 
+🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 🐍 
 
 :snake:
 
